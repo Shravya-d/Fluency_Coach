@@ -1,37 +1,38 @@
-# Fluency_Coach
-Speech Disfluency Detection System
-# Fluency Coach
-
-Fluency Coach is a speech analysis project focused on identifying
-stuttering-related events using the SEP-28k dataset.
-
 ## Dataset
 
-This project uses the SEP-28k dataset released by Apple AIML Research.
+This project uses the **SEP-28k Stuttering Dataset** released by Apple AIML Research.
 
-The dataset contains speech recordings, extracted audio clips,
-and annotations for different speech events.
+The prepared dataset is hosted separately on Google Drive because of its large storage requirements.
 
-## Dataset Preparation
+### Dataset Access
 
-The dataset preparation pipeline includes:
+[Access the SEP28K Dataset – Google Drive](https://drive.google.com/drive/folders/11KHw__flQQElHo5yqHgfw6VLCndXp4Ao?usp=sharing)
 
-1. Downloading the source audio recordings.
-2. Extracting audio clips using annotation start and stop sample indices.
-3. Matching extracted clips with their corresponding annotations.
-4. Generating a metadata CSV containing clip paths and labels.
+The dataset contains:
 
-## Project Structure
+- `wavs/` – Original audio recordings.
+- `clips/` – Extracted audio clips.
+- `SEP28K_metadata.csv` – Metadata and annotations associated with the extracted clips.
+
+### Dataset Directory Structure
 
 ```text
-Fluency_Coach/
-├── notebooks/
-│   └── SEP28K_Dataset_Preparation.ipynb
-├── src/
-│   └── dataset/
-│       ├── download_audio.py
-│       └── extract_clips.py
-├── data/
-├── README.md
-├── requirements.txt
-└── .gitignore
+SEP28K/
+├── wavs/
+├── clips/
+└── SEP28K_metadata.csv
+```
+
+### Dataset Setup
+
+1. Open the Google Drive dataset link.
+2. Download the dataset files you need.
+3. Place them in the expected local dataset directory.
+4. Install the project dependencies.
+5. Run the dataset preparation or analysis notebook.
+
+**Note:** The dataset is not included in this GitHub repository. Users must obtain it separately and comply with the original dataset's licensing and attribution requirements.
+
+### Original Dataset Source
+
+https://github.com/apple-aiml-research/ml-stuttering-events-dataset
