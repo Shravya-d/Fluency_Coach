@@ -294,3 +294,55 @@ reports/generated/
 
 # Temporary folders
 temp/
+# Dataset files - do not upload audio data
+data/*
+!data/.gitkeep
+
+wavs/
+clips/
+*.wav
+*.mp3
+*.flac
+
+# Metadata - keep dataset metadata local unless intentionally shared
+SEP28K_metadata.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Model checkpoints and trained models
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.keras
+*.pkl
+*.joblib
+
+# Logs and temporary files
+*.log
+temp/
+tmp/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
