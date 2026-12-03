@@ -137,9 +137,9 @@ def show_home():
     with col4:
         step_card("STEP 04", "View Results", "See the analysis outcome.")
 
-    # FUTURE SCOPE
+    # CURRENT CAPABILITIES AND FUTURE DIRECTIONS
     st.markdown(
-        '<div class="section-heading">Where we plan to go next</div>',
+        '<div class="section-heading">Current capabilities and future directions</div>',
         unsafe_allow_html=True
     )
 
@@ -148,8 +148,9 @@ def show_home():
     with col1:
         feature_card(
             "🗂️",
-            "Disfluency Classification",
-            "Future work: identify different categories of disfluencies."
+            "Disfluency Categories",
+            "The trained model estimates prolongations, blocks, sound "
+            "repetitions, word repetitions, and interjections."
         )
 
     with col2:

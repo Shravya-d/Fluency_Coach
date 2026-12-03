@@ -1,0 +1,120 @@
+{
+    "project": "Fluency_Coach",
+    "experiment": "Wav2Vec2 Model V1",
+    "model_name": "facebook/wav2vec2-base",
+    "architecture": "Wav2Vec2ForSequenceClassification",
+    "dataset": "SEP-28k",
+    "dataset_splits": {
+        "train": 14679,
+        "validation": 3178,
+        "test": 3049
+    },
+    "labels": [
+        "Prolongation_binary",
+        "Block_binary",
+        "SoundRep_binary",
+        "WordRep_binary",
+        "Interjection_binary"
+    ],
+    "label_definition": {
+        "method": "Majority annotator agreement",
+        "rule": "Original annotation count >= 2",
+        "annotators": 3,
+        "task": "Multi-label classification"
+    },
+    "audio_configuration": {
+        "sampling_rate": 16000,
+        "target_length": 48000,
+        "channels": 1,
+        "duration_seconds": 3
+    },
+    "training_configuration": {
+        "epochs": 3,
+        "batch_size": 2,
+        "gradient_accumulation_steps": 8,
+        "effective_batch_size": 16,
+        "learning_rate": 1e-05,
+        "weight_decay": 0.01,
+        "optimizer": "AdamW",
+        "loss": "Weighted BCEWithLogitsLoss",
+        "mixed_precision": "FP16",
+        "gradient_checkpointing": true
+    },
+    "training_history": [
+        {
+            "epoch": 1,
+            "train_loss": 1.100131376530234,
+            "val_loss": 0.9662555326374167,
+            "time_minutes": 97.74096156756083
+        },
+        {
+            "epoch": 2,
+            "train_loss": 0.909443468963905,
+            "val_loss": 0.8808498029404275,
+            "time_minutes": 13.498025023937226
+        },
+        {
+            "epoch": 3,
+            "train_loss": 0.8182128595396349,
+            "val_loss": 0.8619388501980981,
+            "time_minutes": 14.201995154221853
+        }
+    ],
+    "best_validation_loss": 0.8619388501980981,
+    "validation_thresholds": {
+        "Prolongation_binary": 0.78082967,
+        "Block_binary": 0.64690644,
+        "SoundRep_binary": 0.7010995,
+        "WordRep_binary": 0.65323746,
+        "Interjection_binary": 0.7818308
+    },
+    "test_metrics": {
+        "macro_f1": 0.4750002267412855,
+        "micro_f1": 0.5089570552147239,
+        "category_results": [
+            {
+                "Category": "Prolongation_binary",
+                "Threshold": 0.78082967,
+                "Precision": 0.44214876033057854,
+                "Recall": 0.41796875,
+                "F1-score": 0.42971887550200805,
+                "PR-AUC": 0.4638827604046224
+            },
+            {
+                "Category": "Block_binary",
+                "Threshold": 0.64690644,
+                "Precision": 0.2860215053763441,
+                "Recall": 0.37254901960784315,
+                "F1-score": 0.3236009732360097,
+                "PR-AUC": 0.2850686738849323
+            },
+            {
+                "Category": "SoundRep_binary",
+                "Threshold": 0.7010995,
+                "Precision": 0.39420289855072466,
+                "Recall": 0.5690376569037657,
+                "F1-score": 0.4657534246575342,
+                "PR-AUC": 0.44409739056075626
+            },
+            {
+                "Category": "WordRep_binary",
+                "Threshold": 0.65323746,
+                "Precision": 0.3783231083844581,
+                "Recall": 0.5138888888888888,
+                "F1-score": 0.43580683156654887,
+                "PR-AUC": 0.43224053374620564
+            },
+            {
+                "Category": "Interjection_binary",
+                "Threshold": 0.7818308,
+                "Precision": 0.7867768595041322,
+                "Recall": 0.6638772663877266,
+                "F1-score": 0.7201210287443268,
+                "PR-AUC": 0.761763331530596
+            }
+        ]
+    },
+    "model_directory": "/content/drive/MyDrive/SEP28K/model_checkpoints/wav2vec2_best",
+    "test_samples": 3049,
+    "gpu_used": "Tesla T4"
+}

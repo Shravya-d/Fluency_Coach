@@ -46,7 +46,7 @@ def show_about():
         (
             "04",
             "View Results",
-            "View the possible speech disfluency detection result."
+            "View the overall result, category scores, and detection thresholds."
         )
     ]
 
