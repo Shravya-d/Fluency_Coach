@@ -13,13 +13,9 @@ DESCRIPTION = (
     "designed to support speech awareness and practice."
 )
 
-# The backend URL will be provided once the API is ready.
+# Override with API_URL when the backend runs on a different host.
 API_URL = os.getenv("API_URL", "http://localhost:8000")
 
-# Change this to the actual endpoint agreed upon with your teammate.
 PREDICT_ENDPOINT = f"{API_URL}/predict"
-
-# Keep this False until the real model API is available.
-USE_MOCK_MODE = False
 
 ALLOWED_AUDIO_TYPES = ["wav", "mp3"]

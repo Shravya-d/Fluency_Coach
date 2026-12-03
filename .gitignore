@@ -346,3 +346,10 @@ desktop.ini
 # IDE settings
 .vscode/
 .idea/
+
+# Ignore selected notebooks
+notebooks/SEP28K_Dataset_Preparation_Kaggle.ipynb
+notebooks/SEP28K_Label_Analysis_Kaggle.ipynb
+notebooks/SEP28K_Wav2Vec2_Training_Kaggle.ipynb
+
+tests/
